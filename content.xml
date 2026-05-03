@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260503175711E5JY5M</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260503175711K1LZJM</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Los Itinerarios Formativos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Rumbo al Futuro</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María González Pérez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Vamos a explorar las distintas vías formativas que se presentan al alumnado una vez finalizados los estudios de educación secundaria obligatoria.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777823661373</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mopyb0hd-5sk8ur4my</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Los Itinerarios Formativos</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Los Itinerarios Formativos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Los Itinerarios Formativos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Los Itinerarios Formativos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0hd-5sk8ur4my</odePageId>
+      <odeBlockId>block-1777818134800-ypcuhdmma</odeBlockId>
+      <blockName>Los Itinerarios Formativos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hd-5sk8ur4my</odePageId>
+          <odeBlockId>block-1777818134800-ypcuhdmma</odeBlockId>
+          <odeIdeviceId>idevice-1777818134798-w3syjzysl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Etapa educativa y nivel</strong></p>
+<p>Temporalización: 3er Trimestre<br />Sesiones: 5 sesiones<br />Etapa: EDUCACIÓN SECUNDARIA OBLIGATORIA, Curso: 4ºESO<br />Materia: FORMACIÓN Y ORIENTACIÓN PERSONAL Y PROFESIONAL (FOPP)<br />Relación interdisciplinar entre áreas: Se podría incorporar alguna sesión de Tutoría.</p>
+<p><strong></strong></p>
+<p><strong>Agrupamientos</strong></p>
+<p>La disposición del alumnado en relación a la tarea se describe a continuación:</p>
+<p>- Gran grupo - clase, para la exposición oral</p>
+<p>- Equipos flexibles - para la formación de equipos de trabajo</p>
+<p>- Trabajo individual - reflexión individual sobre su propio itinerario académico</p>
+<p>- Pequeño grupo - elaboración de productos</p>
+<p><strong></strong></p>
+<p><strong>Te</strong><strong>mporalización</strong></p>
+<p>Temporalización: 3er Trimestre<br />Sesiones: 5 sesiones</p>
+<p><br /><strong>Descripción de los productos</strong></p>
+<p><strong>Producto Nº1: ¿DE QUÉ VA ESO DE LA FORMACIÓN PROFESIONAL? (3 Sesiones)</strong></p>
+<p>Se busca que el alumnado analice y reflexione sobre las distintas posibilidades formativas que se le presentan una vez finalizados los estudios de Educación Secundaria Obligatoria, si han obtenido el título de ESO (ciclos formativos de grado medio / bachillerato) o no (formación profesional básica).</p>
+<p>Para ello, en la primera sesión, se establece un debate en gran grupo para comprobar el grado de conocimiento de los conceptos que vamos a trabajar, planteando una batería de preguntas: ¿Qué pensáis hacer el próximo curso?; ¿Cómo es veis dentro de tres años?; ¿Qué os gustaría hacer en un futuro?</p>
+<p>Una vez introducidos conceptos como "itinerario formativo" y "aprendizaje a lo largo de la vida", vamos a abordar los estudios de Formación Profesional.</p>
+<p>Actividad 1. Proyectamos un video sobre tópicos acerca de la Formación Profesional y les planteamos un cuestionario a resolver de forma individual.</p>
+<p>Actividad 2. En la segunda sesión formamos grupos de 2/3 alumnos que tendrán que investigar acerca de las distintas familias profesionales de la FP y realizar una infografía que les ayudará a exponer su investigación ante el gran grupo clase (sesión 3).</p>
+<p><strong>Producto Nº2 : ¿QUÉ SABES DEL BACHILLERATO? (2 sesiones)</strong></p>
+<p>En gran grupo la docente facilitará las instrucciones para llevar a cabo la actividad propuesta.</p>
+<p>Se formarán  grupos (2/3 alumnos/as). Cada grupo elaborará un Podcast que recoja los aspectos más relevantes sobre los estudios de Bachillerato (objetivos, duración, modalidades, materias, etc).</p>
+<p>Podrán utilizar herramientas como CapCut, o cualquier otra que alumnado decida.</p>
+<p>Actividad 1. Elaboración de los Podcast siguiendo las instrucciones facilitadas por la docente.</p>
+<p>Actividad 2. Presentación y audición en el aula de los Podcast elaborados por el alumnado.</p>
+<p>Materiales:</p>
+<p>Portátiles en el aula, Proyector, Pantalla, Sonido, Conexión a internet, Teams</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777818134798-w3syjzysl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Etapa educativa y nivel</strong></p>\n<p>Temporalización: 3er Trimestre<br />Sesiones: 5 sesiones<br />Etapa: EDUCACIÓN SECUNDARIA OBLIGATORIA, Curso: 4ºESO<br />Materia: FORMACIÓN Y ORIENTACIÓN PERSONAL Y PROFESIONAL (FOPP)<br />Relación interdisciplinar entre áreas: Se podría incorporar alguna sesión de Tutoría.</p>\n<p><strong></strong></p>\n<p><strong>Agrupamientos</strong></p>\n<p>La disposición del alumnado en relación a la tarea se describe a continuación:</p>\n<p>- Gran grupo - clase, para la exposición oral</p>\n<p>- Equipos flexibles - para la formación de equipos de trabajo</p>\n<p>- Trabajo individual - reflexión individual sobre su propio itinerario académico</p>\n<p>- Pequeño grupo - elaboración de productos</p>\n<p><strong></strong></p>\n<p><strong>Te</strong><strong>mporalización</strong></p>\n<p>Temporalización: 3er Trimestre<br />Sesiones: 5 sesiones</p>\n<p><br /><strong>Descripción de los productos</strong></p>\n<p><strong>Producto Nº1: ¿DE QUÉ VA ESO DE LA FORMACIÓN PROFESIONAL? (3 Sesiones)</strong></p>\n<p>Se busca que el alumnado analice y reflexione sobre las distintas posibilidades formativas que se le presentan una vez finalizados los estudios de Educación Secundaria Obligatoria, si han obtenido el título de ESO (ciclos formativos de grado medio / bachillerato) o no (formación profesional básica).</p>\n<p>Para ello, en la primera sesión, se establece un debate en gran grupo para comprobar el grado de conocimiento de los conceptos que vamos a trabajar, planteando una batería de preguntas: ¿Qué pensáis hacer el próximo curso?; ¿Cómo es veis dentro de tres años?; ¿Qué os gustaría hacer en un futuro?</p>\n<p>Una vez introducidos conceptos como \"itinerario formativo\" y \"aprendizaje a lo largo de la vida\", vamos a abordar los estudios de Formación Profesional.</p>\n<p>Actividad 1. Proyectamos un video sobre tópicos acerca de la Formación Profesional y les planteamos un cuestionario a resolver de forma individual.</p>\n<p>Actividad 2. En la segunda sesión formamos grupos de 2/3 alumnos que tendrán que investigar acerca de las distintas familias profesionales de la FP y realizar una infografía que les ayudará a exponer su investigación ante el gran grupo clase (sesión 3).</p>\n<p><strong>Producto Nº2 : ¿QUÉ SABES DEL BACHILLERATO? (2 sesiones)</strong></p>\n<p>En gran grupo la docente facilitará las instrucciones para llevar a cabo la actividad propuesta.</p>\n<p>Se formarán  grupos (2/3 alumnos/as). Cada grupo elaborará un Podcast que recoja los aspectos más relevantes sobre los estudios de Bachillerato (objetivos, duración, modalidades, materias, etc).</p>\n<p>Podrán utilizar herramientas como CapCut, o cualquier otra que alumnado decida.</p>\n<p>Actividad 1. Elaboración de los Podcast siguiendo las instrucciones facilitadas por la docente.</p>\n<p>Actividad 2. Presentación y audición en el aula de los Podcast elaborados por el alumnado.</p>\n<p>Materiales:</p>\n<p>Portátiles en el aula, Proyector, Pantalla, Sonido, Conexión a internet, Teams</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0he-02tcy8qwr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0he-02tcy8qwr</odePageId>
+      <odeBlockId>block-mopuvb7m-rnp0izkzr</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0he-02tcy8qwr</odePageId>
+          <odeBlockId>block-mopuvb7m-rnp0izkzr</odeBlockId>
+          <odeIdeviceId>idevice-mopuvb7m-2bgr41fhp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>A.- JUSTIFICACIÓN</strong></p>
+<p>El reto que se plantea con esta situación de aprendizaje es propiciar que el alumnado desarrolle destrezas y actitudes que le ayuden a tomar decisiones adecuadas y coherentes con sus intereses, inquietudes y necesidades en cada momento de la vida, para mejorar su desempeño personal, social, académico y profesional. </p>
+<p>Por otro lado, se trata de que afronte con realismo su propio itinerario formativo y profesional, explorando las oportunidades académicas, formativas y laborales que le ofrece el entorno.</p>
+<p></p>
+<p><strong>B.- RELACIÓN ODS</strong></p>
+<p>Esta situación de aprendizaje va a ayudar a promover al alumnado a tomar conciencia de los Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030, así como los retos de la educación del siglo XXI.</p>
+<p>Los ODS y los retos de educación que están vinculados a esta situación de aprendizaje serán los siguientes:</p>
+<p>- ODS Nº4: Educación de Calidad.</p>
+<p>- ODS Nº5: Igualdad de Género.</p>
+<p>- ODS Nº8: Trabajo Decente y Crecimiento Económico.</p>
+<p>- ODS Nº10: Reducción de las Desigualdades.</p>
+<p><strong>Los retos del siglo XXI serán los siguientes:</strong></p>
+<p>- Analizar de manera crítica y aprovechar las oportunidades de todo tipo que ofrece la sociedad actual, en particular las de la cultura en la era digital, evaluando sus beneficios y riesgos y haciendo un uso ético y responsable que contribuya a la mejora de la calidad de vida personal y colectiva.</p>
+<p>- Aceptar la incertidumbre como una oportunidad para articular respuestas más creativas, aprendiendo a manejar la ansiedad que puede llevar aparejada.</p>
+<p>- Sentirse parte de un proyecto colectivo, tanto en el ámbito local como en el global, desarrollando empatía y generosidad.<br /></p>
+<p>- Desarrollar las habilidades que le permitan seguir aprendiendo a lo largo de la vida, desde la confianza en el conocimiento como motor del desarrollo y la valoración crítica de los riesgos y beneficios de este último..</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mopuvb7m-2bgr41fhp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>A.- JUSTIFICACIÓN</strong></p>\n<p>El reto que se plantea con esta situación de aprendizaje es propiciar que el alumnado desarrolle destrezas y actitudes que le ayuden a tomar decisiones adecuadas y coherentes con sus intereses, inquietudes y necesidades en cada momento de la vida, para mejorar su desempeño personal, social, académico y profesional. </p>\n<p>Por otro lado, se trata de que afronte con realismo su propio itinerario formativo y profesional, explorando las oportunidades académicas, formativas y laborales que le ofrece el entorno.</p>\n<p></p>\n<p><strong>B.- RELACIÓN ODS</strong></p>\n<p>Esta situación de aprendizaje va a ayudar a promover al alumnado a tomar conciencia de los Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030, así como los retos de la educación del siglo XXI.</p>\n<p>Los ODS y los retos de educación que están vinculados a esta situación de aprendizaje serán los siguientes:</p>\n<p>- ODS Nº4: Educación de Calidad.</p>\n<p>- ODS Nº5: Igualdad de Género.</p>\n<p>- ODS Nº8: Trabajo Decente y Crecimiento Económico.</p>\n<p>- ODS Nº10: Reducción de las Desigualdades.</p>\n<p><strong>Los retos del siglo XXI serán los siguientes:</strong></p>\n<p>- Analizar de manera crítica y aprovechar las oportunidades de todo tipo que ofrece la sociedad actual, en particular las de la cultura en la era digital, evaluando sus beneficios y riesgos y haciendo un uso ético y responsable que contribuya a la mejora de la calidad de vida personal y colectiva.</p>\n<p>- Aceptar la incertidumbre como una oportunidad para articular respuestas más creativas, aprendiendo a manejar la ansiedad que puede llevar aparejada.</p>\n<p>- Sentirse parte de un proyecto colectivo, tanto en el ámbito local como en el global, desarrollando empatía y generosidad.<br /></p>\n<p>- Desarrollar las habilidades que le permitan seguir aprendiendo a lo largo de la vida, desde la confianza en el conocimiento como motor del desarrollo y la valoración crítica de los riesgos y beneficios de este último..</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0he-8no5apvc9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0he-8no5apvc9</odePageId>
+      <odeBlockId>block-1777821006502-uyrsb77in</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0he-8no5apvc9</odePageId>
+          <odeBlockId>block-1777821006502-uyrsb77in</odeBlockId>
+          <odeIdeviceId>idevice-1777821006500-c4m0b951n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td colspan="3" width="634" style="width: 100.087%;">
+<p><strong>CONEXIÓN CON LOS ELEMENTOS CURRICULARES</strong></p>
+</td>
+</tr>
+<tr>
+<td width="229" style="width: 33.3915%;">
+<p><strong>Competencias específicas</strong></p>
+</td>
+<td width="239" style="width: 33.3915%;">
+<p><strong>Criterios de evaluación</strong></p>
+</td>
+<td width="166" style="width: 33.3043%;">
+<p><strong>Relación con las competencias clave</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3915%;">
+<p><strong>Competencia específica 5.</strong></p>
+<p>Explorar las oportunidades académicas y profesionales que ofrece el entorno, descubriendo y priorizando las necesidades e intereses personales y vocacionales y desarrollando el espíritu de iniciativa y de superación y las destrezas necesarias en la toma de decisiones, para llevar a cabo un proyecto personal, académico y profesional propio y realizar una primera aproximación al diseño de un plan de búsqueda activa de empleo.</p>
+</td>
+<td style="width: 33.3915%;">
+<p>5.1. Realizar un proyecto personal, académico y profesional propio y aproximarse al proceso de búsqueda activo de empleo, priorizando las necesidades y descubriendo los intereses personales y vocacionales mediante la exploración de oportunidades académicas y profesionales que ofrece el entorno y desarrollando las destrezas necesarias en proceso de toma de decisiones.<br /></p>
+<p>5.2. Explorar el entorno próximo identificando las oportunidades académicas y profesionales que ofrece, valorando aquellas que mejor se adaptan a las cualidades e intereses personales y potenciando el espíritu de iniciativa y superación.</p>
+</td>
+<td style="width: 33.3043%;">CD1, CD3, CPSAA4, CPSAA5, CE1, CE2, CE3</td>
+</tr>
+<tr>
+<td colspan="3" style="width: 100.087%;"><strong>Saberes Básicos</strong></td>
+</tr>
+<tr>
+<td colspan="3" style="width: 100.087%;">
+<p><strong>Bloque C. Proyecto personal, académico-profesional y aproximación a la búsqueda activa de empleo.</strong><br /></p>
+<p>Programas, oportunidades y ayudas para la formación. Servicios de orientación académica y profesional. Formación permanente a lo largo de la vida.</p>
+<p>Planes de autoconocimiento y de formación académica y profesional. Cualidades personales. Fortalezas y debilidades. Fases del plan: exploración, diagnóstico, perfiles académicos y profesionales, toma de decisiones. Aspiraciones y metas.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777821006500-c4m0b951n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td colspan=\"3\" width=\"634\" style=\"width: 100.087%;\">\n<p><strong>CONEXIÓN CON LOS ELEMENTOS CURRICULARES</strong></p>\n</td>\n</tr>\n<tr>\n<td width=\"229\" style=\"width: 33.3915%;\">\n<p><strong>Competencias específicas</strong></p>\n</td>\n<td width=\"239\" style=\"width: 33.3915%;\">\n<p><strong>Criterios de evaluación</strong></p>\n</td>\n<td width=\"166\" style=\"width: 33.3043%;\">\n<p><strong>Relación con las competencias clave</strong></p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 33.3915%;\">\n<p><strong>Competencia específica 5.</strong></p>\n<p>Explorar las oportunidades académicas y profesionales que ofrece el entorno, descubriendo y priorizando las necesidades e intereses personales y vocacionales y desarrollando el espíritu de iniciativa y de superación y las destrezas necesarias en la toma de decisiones, para llevar a cabo un proyecto personal, académico y profesional propio y realizar una primera aproximación al diseño de un plan de búsqueda activa de empleo.</p>\n</td>\n<td style=\"width: 33.3915%;\">\n<p>5.1. Realizar un proyecto personal, académico y profesional propio y aproximarse al proceso de búsqueda activo de empleo, priorizando las necesidades y descubriendo los intereses personales y vocacionales mediante la exploración de oportunidades académicas y profesionales que ofrece el entorno y desarrollando las destrezas necesarias en proceso de toma de decisiones.<br /></p>\n<p>5.2. Explorar el entorno próximo identificando las oportunidades académicas y profesionales que ofrece, valorando aquellas que mejor se adaptan a las cualidades e intereses personales y potenciando el espíritu de iniciativa y superación.</p>\n</td>\n<td style=\"width: 33.3043%;\">CD1, CD3, CPSAA4, CPSAA5, CE1, CE2, CE3</td>\n</tr>\n<tr>\n<td colspan=\"3\" style=\"width: 100.087%;\"><strong>Saberes Básicos</strong></td>\n</tr>\n<tr>\n<td colspan=\"3\" style=\"width: 100.087%;\">\n<p><strong>Bloque C. Proyecto personal, académico-profesional y aproximación a la búsqueda activa de empleo.</strong><br /></p>\n<p>Programas, oportunidades y ayudas para la formación. Servicios de orientación académica y profesional. Formación permanente a lo largo de la vida.</p>\n<p>Planes de autoconocimiento y de formación académica y profesional. Cualidades personales. Fortalezas y debilidades. Fases del plan: exploración, diagnóstico, perfiles académicos y profesionales, toma de decisiones. Aspiraciones y metas.</p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0hf-17zlfu8sp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0hf-17zlfu8sp</odePageId>
+      <odeBlockId>block-1777821935375-ykas76k1b</odeBlockId>
+      <blockName>Metodologías activas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hf-17zlfu8sp</odePageId>
+          <odeBlockId>block-1777821935375-ykas76k1b</odeBlockId>
+          <odeIdeviceId>idevice-1777821935373-zkvgn3lgy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>A- Aprendizaje por proyectos: </strong>Esta estrategia está basada en la resolución de problemas y preguntas, que hace que los alumnos se impliquen en la toma de decisiones y en los procesos de investigación, dándoles la oportunidad de trabajar de manera autónoma en la realización del producto final presentado ante el resto del alumnado.</p>
+<p><strong>B- Aprendizaje Cooperativo: </strong>Este tipo de metodología favorece la interacción, actitud más activa en el aprendizaje ya que se incrementa el sentido de la responsabilidad del alumnado, además de desarrollan la capacidad de comunicación</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777821935373-zkvgn3lgy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>A- Aprendizaje por proyectos: </strong>Esta estrategia está basada en la resolución de problemas y preguntas, que hace que los alumnos se impliquen en la toma de decisiones y en los procesos de investigación, dándoles la oportunidad de trabajar de manera autónoma en la realización del producto final presentado ante el resto del alumnado.</p>\n<p><strong>B- Aprendizaje Cooperativo: </strong>Este tipo de metodología favorece la interacción, actitud más activa en el aprendizaje ya que se incrementa el sentido de la responsabilidad del alumnado, además de desarrollan la capacidad de comunicación</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0hf-kq2qlca27</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0hf-kq2qlca27</odePageId>
+      <odeBlockId>block-1777822013696-bse5mtutl</odeBlockId>
+      <blockName>Vinculación con los proyectos y programas de centro</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hf-kq2qlca27</odePageId>
+          <odeBlockId>block-1777822013696-bse5mtutl</odeBlockId>
+          <odeIdeviceId>idevice-1777822013693-2g11dieaw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se establece colaboración con el departamento de Orientación en el programa de Orientación Académica y Vocacional del alumnado de cuarto curso de ESO.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777822013693-2g11dieaw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se establece colaboración con el departamento de Orientación en el programa de Orientación Académica y Vocacional del alumnado de cuarto curso de ESO.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0hf-s8zap8jje</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0hf-s8zap8jje</odePageId>
+      <odeBlockId>block-1777822191866-tyggoc5ge</odeBlockId>
+      <blockName>Actividades complementarias</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hf-s8zap8jje</odePageId>
+          <odeBlockId>block-1777822191866-tyggoc5ge</odeBlockId>
+          <odeIdeviceId>idevice-1777822191865-25fo5kvcw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se propone la participación de todo el alumnado de cuarto curso ESO en las charlas que imparte el Servicio Público de Empleo dentro del programa DIES,</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777822191865-25fo5kvcw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se propone la participación de todo el alumnado de cuarto curso ESO en las charlas que imparte el Servicio Público de Empleo dentro del programa DIES,</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopyb0hf-v2y7bz9iu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Atribución y fichero descargable.</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopyb0hf-v2y7bz9iu</odePageId>
+      <odeBlockId>block-1777822494878-rm2vx5hqz</odeBlockId>
+      <blockName>Atribución y descarga</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hf-v2y7bz9iu</odePageId>
+          <odeBlockId>block-1777822494878-rm2vx5hqz</odeBlockId>
+          <odeIdeviceId>idevice-1777822494876-3mttmgpub</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>  <img src="{{context_path}}/content/resources/mceclip0.png" width="271" height="43" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777822494876-3mttmgpub","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>  <img src=\"{{context_path}}/content/resources/mceclip0.png\" width=\"271\" height=\"43\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mopyb0hf-v2y7bz9iu</odePageId>
+      <odeBlockId>block-1777823416661-zltsgaclh</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopyb0hf-v2y7bz9iu</odePageId>
+          <odeBlockId>block-1777823416661-zltsgaclh</odeBlockId>
+          <odeIdeviceId>idevice-1777823416659-89y3ziat9</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Los Itinerarios Formativos</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Vamos a explorar las distintas vías formativas que se presentan al alumnado una vez finalizados los estudios de educación secundaria obligatoria.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">María González Pérez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
